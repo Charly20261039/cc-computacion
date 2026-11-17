@@ -241,3 +241,7 @@ footer { padding-bottom: 80px; }
   .pagina h1 { font-size: 1.55rem; }
   .articulo { padding: 18px; }
 }
+
+/* Grilla de 3 columnas en pantallas anchas (7 tarjetas: 3 + 3 + 1 ancha) */
+@media (min-width: 900px) { .tarjetas { grid-template-columns: repeat(3, 1fr); } }
+.tarjetas .ancha { grid-column: 1 / -1; }
