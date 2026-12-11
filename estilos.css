@@ -254,3 +254,6 @@ footer { padding-bottom: 80px; }
 .mapa-caja { max-width: 640px; margin-top: 26px; }
 #ubicacion { padding-bottom: 60px; }
 @media (max-width: 600px) { .mapa iframe { height: 320px; } }
+
+/* Fondo de agua con ícono y dibujos de informática (se repite en todas las páginas) */
+body { background: var(--fondo) url("imagenes/fondo-informatica.svg") repeat; }
