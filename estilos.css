@@ -245,3 +245,12 @@ footer { padding-bottom: 80px; }
 /* Grilla de 3 columnas en pantallas anchas (7 tarjetas: 3 + 3 + 1 ancha) */
 @media (min-width: 900px) { .tarjetas { grid-template-columns: repeat(3, 1fr); } }
 .tarjetas .ancha { grid-column: 1 / -1; }
+
+/* Mapa de ubicación (Google Maps incrustado) */
+.mapa { border-radius: 10px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.12); border: 1px solid #d5dbe1; background: #eef1f4; }
+.mapa iframe { display: block; width: 100%; height: 400px; border: 0; }
+.mapa-caja .mapa { box-shadow: none; }
+.mapa-caja h3 { color: var(--azul); font-size: 1.3rem; margin-bottom: 4px; }
+.mapa-caja { max-width: 640px; margin-top: 26px; }
+#ubicacion { padding-bottom: 60px; }
+@media (max-width: 600px) { .mapa iframe { height: 320px; } }
